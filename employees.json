@@ -1,0 +1,37 @@
+[
+    {
+        "Employee ID": 1,
+        "Name": "Arjun",
+        "Age": 25,
+        "Designation": "tester",
+        "Department": "IT"
+    },
+    {
+        "Employee ID": 2,
+        "Name": "Bala",
+        "Age": 28,
+        "Designation": "developer",
+        "Department": "IT"
+    },
+    {
+        "Employee ID": 3,
+        "Name": "Siva",
+        "Age": 28,
+        "Designation": "ETL Tester",
+        "Department": "IT"
+    },
+    {
+        "Employee ID": 101,
+        "Name": "Raghul R L",
+        "Age": 24,
+        "Designation": "Trainee Engineer",
+        "Department": "IT"
+    },
+    {
+        "Employee ID": 102,
+        "Name": "Sen",
+        "Age": 32,
+        "Designation": "Admin IT",
+        "Department": "HR "
+    }
+]
